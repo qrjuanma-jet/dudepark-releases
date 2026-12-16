@@ -1,18 +1,18 @@
 ﻿{
-    "updatedAt":  "2026-12-16T19:50:32Z",
+    "updatedAt":  "2026-12-16T20:00:56Z",
     "dudepark":  {
-                     "versionCode":  25,
-                     "versionName":  "6.0",
+                     "versionCode":  26,
+                     "versionName":  "6.1",
                      "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/dudepark.apk",
-                     "sha256":  "63653d9f30ee7e9c0e2c9aca522318d0a246b40b5a12ee69f7421b2dcc20d807",
+                     "sha256":  "d043e4233a92d149dfa441812183e4e7ab6e396bb023feb1bc5d22ae6cb03b72",
                      "sizeBytes":  87103,
-                     "notes":  "Actualización OTA nativa en 1 toque desde DUDEPARK Releases + GateGuard v2 offline."
+                     "notes":  "Puerta de garaje animada que sube al abrir la puerta real + voz «Abre DUDEPARK» (eliminados 2 golpecitos atrás)."
                  },
     "instalacion":  {
                         "versionCode":  11,
                         "versionName":  "2.9",
                         "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/instalacion.apk",
-                        "sha256":  "30ba8c220bbb8bf65193170ea801031c074becaec139f758207c5006510b03f1",
+                        "sha256":  "333116bfb9df8ea489308e1a37d60e852c90aa87427df87cadc4c2bc08b6c708",
                         "sizeBytes":  62460,
                         "notes":  "Baliza iBeacon BLE integrada en GateGuard v2 para iPhone (Oye Siri, abre DUDEPARK) + OTA nativa."
                     }
