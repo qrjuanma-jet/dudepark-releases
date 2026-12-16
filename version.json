@@ -1,0 +1,19 @@
+﻿{
+    "updatedAt":  "2026-12-16T19:16:41Z",
+    "dudepark":  {
+                     "versionCode":  25,
+                     "versionName":  "6.0",
+                     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/dudepark.apk",
+                     "sha256":  "b49d2475ec17930f744bdb590664ed808d4e65e3ba760b023ea113c2890891c6",
+                     "sizeBytes":  87103,
+                     "notes":  "Actualización OTA nativa en 1 toque desde DUDEPARK Releases + GateGuard v2 offline."
+                 },
+    "instalacion":  {
+                        "versionCode":  10,
+                        "versionName":  "2.8",
+                        "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/instalacion.apk",
+                        "sha256":  "cb8be1e8ce583123517140d3e9207da4e8629b217261d09171fb0b10e4857d88",
+                        "sizeBytes":  62460,
+                        "notes":  "Actualización OTA nativa en 1 toque desde DUDEPARK Releases + conexión directa Wi-Fi a centralitas selladas y GateGuard v2."
+                    }
+}
