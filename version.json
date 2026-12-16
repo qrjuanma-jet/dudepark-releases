@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-16T20:35:12Z",
+    "updatedAt":  "2026-12-16T20:41:24Z",
     "dudepark":  {
                      "versionCode":  26,
                      "versionName":  "6.1",
@@ -9,12 +9,12 @@
                      "notes":  "Puerta de garaje animada que sube al abrir la puerta real + voz «Abre DUDEPARK» (eliminados 2 golpecitos atrás)."
                  },
     "instalacion":  {
-                        "versionCode":  12,
-                        "versionName":  "2.10",
+                        "versionCode":  13,
+                        "versionName":  "2.11",
                         "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/instalacion.apk",
-                        "sha256":  "3d9c4e328488191bc119bf1214584a134b6518f841c86704652b441c2f1ee0db",
+                        "sha256":  "5ad4a0eda16cd2834f5a98c186aa9f377005caf6656d5d0e71ac0b65199e59b8",
                         "sizeBytes":  62460,
-                        "notes":  "Capturas de pantalla habilitadas para soporte técnico + baliza iBeacon en GateGuard v2."
+                        "notes":  "Corrección cierre \u003c/script\u003e en GateGuard v2 + capturas habilitadas + OTA nativa operativa."
                     },
     "ios":  {
                 "versionName":  "1.0",
