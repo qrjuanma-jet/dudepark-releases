@@ -1,0 +1,42 @@
+﻿{
+    "name":  "DUDEPARK Oficial",
+    "identifier":  "com.dudepark.releases",
+    "subtitle":  "Abre tu puerta de garaje con tu iPhone y Siri sin cobertura",
+    "description":  "Canal oficial OTA de DUDEPARK para iPhone (SideStore / AltStore). Puerta de garaje animada, baliza iBeacon y voz «Oye Siri, abre DUDEPARK».",
+    "iconURL":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/icon-dudepark.png",
+    "website":  "https://www.dudepark.com",
+    "tintColor":  "#0066FF",
+    "apps":  [
+                 {
+                     "name":  "DUDEPARK",
+                     "bundleIdentifier":  "com.dudepark.ios",
+                     "developerName":  "DUDEPARK",
+                     "subtitle":  "Mando inteligente de garaje con Siri e iBeacon",
+                     "localizedDescription":  "Abre tu puerta de garaje comunitaria con tu iPhone y con tu voz («Oye Siri, abre DUDEPARK»), incluso en sótanos sin cobertura ni internet. Incluye puerta de garaje animada sincronizada con la apertura real y seguridad criptográfica offline GateGuard v2.",
+                     "iconURL":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/icon-dudepark.png",
+                     "tintColor":  "#0066FF",
+                     "category":  "utilities",
+                     "versions":  [
+                                      {
+                                          "version":  "1.0",
+                                          "buildVersion":  "1",
+                                          "date":  "2026-12-16",
+                                          "localizedDescription":  "Primera versión iOS con puerta de garaje animada, baliza iBeacon en segundo plano, GateGuard v2 offline y voz nativa «Oye Siri, abre DUDEPARK».",
+                                          "downloadURL":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/dudepark.ipa",
+                                          "size":  350000,
+                                          "minOSVersion":  "16.0"
+                                      }
+                                  ],
+                     "appPermissions":  {
+                                            "entitlements":  [
+
+                                                             ],
+                                            "privacy":  {
+                                                            "NSLocationAlwaysAndWhenInUseUsageDescription":  "Detecta la baliza iBeacon de tu puerta de garaje en segundo plano sin cobertura.",
+                                                            "NSBluetoothAlwaysUsageDescription":  "Escucha la baliza BLE pasiva de tu puerta de garaje sin emparejamiento.",
+                                                            "NSLocalNetworkUsageDescription":  "Abre la puerta de garaje en red local (192.168.33.1) sin internet."
+                                                        }
+                                        }
+                 }
+             ]
+}
