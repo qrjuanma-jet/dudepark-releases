@@ -23,7 +23,7 @@
           "date": "2026-12-20",
           "localizedDescription": "Primera versión iOS con puerta de garaje animada, baliza iBeacon en segundo plano, GateGuard v2 offline y voz nativa «Oye Siri, abre DUDEPARK».",
           "downloadURL": "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/dudepark.ipa",
-          "size": 155499,
+          "size": 158782,
           "minOSVersion": "16.0"
         }
       ],
