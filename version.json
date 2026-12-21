@@ -1,12 +1,12 @@
 {
   "updatedAt": "2026-12-16T20:41:24Z",
   "dudepark": {
-    "versionCode": 26,
-    "versionName": "6.1",
+    "versionCode": 27,
+    "versionName": "6.2",
     "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/dudepark.apk",
-    "sha256": "d043e4233a92d149dfa441812183e4e7ab6e396bb023feb1bc5d22ae6cb03b72",
-    "sizeBytes": 87103,
-    "notes": "Puerta de garaje animada que sube al abrir la puerta real + voz «Abre DUDEPARK» (eliminados 2 golpecitos atrás)."
+    "sha256": "c0156e4c1ce290d44659b7981d73644b18028bbe87bf2fd78ec9ce7d412f35d0",
+    "sizeBytes": 91199,
+    "notes": "Nuevo boton directo para reservar plazas en dudepark.com (con Google Pay nativo)."
   },
   "instalacion": {
     "versionCode": 13,
