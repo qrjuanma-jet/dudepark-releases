@@ -1,26 +1,27 @@
 {
-    "updatedAt":  "2026-12-16T20:41:24Z",
-    "dudepark":  {
-                     "versionCode":  26,
-                     "versionName":  "6.1",
-                     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/dudepark.apk",
-                     "sha256":  "d043e4233a92d149dfa441812183e4e7ab6e396bb023feb1bc5d22ae6cb03b72",
-                     "sizeBytes":  87103,
-                     "notes":  "Puerta de garaje animada que sube al abrir la puerta real + voz «Abre DUDEPARK» (eliminados 2 golpecitos atrás)."
-                 },
-    "instalacion":  {
-                        "versionCode":  13,
-                        "versionName":  "2.11",
-                        "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/instalacion.apk",
-                        "sha256":  "5ad4a0eda16cd2834f5a98c186aa9f377005caf6656d5d0e71ac0b65199e59b8",
-                        "sizeBytes":  62460,
-                        "notes":  "Corrección cierre \u003c/script\u003e en GateGuard v2 + capturas habilitadas + OTA nativa operativa."
-                    },
-    "ios":  {
-                "versionName":  "1.0",
-                "buildVersion":  1,
-                "sidestoreSourceUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/sidestore-source.json",
-                "ipaUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/dudepark.ipa",
-                "notes":  "Fuente OTA SideStore operativa con puerta animada, iBeacon y «Oye Siri, abre DUDEPARK»."
-            }
+  "updatedAt": "2026-12-16T20:41:24Z",
+  "dudepark": {
+    "versionCode": 26,
+    "versionName": "6.1",
+    "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/dudepark.apk",
+    "sha256": "d043e4233a92d149dfa441812183e4e7ab6e396bb023feb1bc5d22ae6cb03b72",
+    "sizeBytes": 87103,
+    "notes": "Puerta de garaje animada que sube al abrir la puerta real + voz «Abre DUDEPARK» (eliminados 2 golpecitos atrás)."
+  },
+  "instalacion": {
+    "versionCode": 13,
+    "versionName": "2.11",
+    "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/instalacion.apk",
+    "sha256": "5ad4a0eda16cd2834f5a98c186aa9f377005caf6656d5d0e71ac0b65199e59b8",
+    "sizeBytes": 62460,
+    "notes": "Corrección cierre </script> en GateGuard v2 + capturas habilitadas + OTA nativa operativa."
+  },
+  "ios": {
+    "versionName": "1.5",
+    "buildVersion": 1,
+    "sidestoreSourceUrl": "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/sidestore-source.json",
+    "ipaUrl": "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/dudepark.ipa",
+    "notes": "Fuente OTA SideStore operativa con puerta animada, iBeacon y «Oye Siri, abre DUDEPARK».",
+    "versionCode": 6
+  }
 }
