@@ -17,11 +17,11 @@
     "notes": "Corrección cierre </script> en GateGuard v2 + capturas habilitadas + OTA nativa operativa."
   },
   "ios": {
-    "versionName": "1.6",
+    "versionName": "1.8",
     "buildVersion": 1,
     "sidestoreSourceUrl": "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/sidestore-source.json",
     "ipaUrl": "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/dudepark.ipa",
     "notes": "Fuente OTA SideStore operativa con puerta animada, iBeacon y «Oye Siri, abre DUDEPARK».",
-    "versionCode": 7
+    "versionCode": 9
   }
 }
