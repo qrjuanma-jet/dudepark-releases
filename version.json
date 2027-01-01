@@ -1,20 +1,20 @@
 {
   "updatedAt": "2026-12-16T20:41:24Z",
   "dudepark": {
-    "versionCode": 27,
-    "versionName": "6.2",
+    "versionCode": 29,
+    "versionName": "6.4",
     "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/dudepark.apk",
-    "sha256": "c0156e4c1ce290d44659b7981d73644b18028bbe87bf2fd78ec9ce7d412f35d0",
+    "sha256": "fde08ca69755bc67011e7d34bc232a80df6107c5182926ad8bd87409c1c65de9",
     "sizeBytes": 91199,
-    "notes": "Nuevo boton directo para reservar plazas en dudepark.com (con Google Pay nativo)."
+    "notes": "Nuevo estilo profesional claro sobrio (gris claro, azul claro, texto negro) + acceso directo Reservar plaza con inicio de sesion SSO automatico."
   },
   "instalacion": {
-    "versionCode": 13,
-    "versionName": "2.11",
+    "versionCode": 14,
+    "versionName": "2.12",
     "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/dudepark-releases/main/instalacion.apk",
-    "sha256": "5ad4a0eda16cd2834f5a98c186aa9f377005caf6656d5d0e71ac0b65199e59b8",
+    "sha256": "82f1e154a40fd8cfba06fb0ca4bfacd4e4854135f40a48e3c21e85a39abd47a4",
     "sizeBytes": 62460,
-    "notes": "Corrección cierre </script> en GateGuard v2 + capturas habilitadas + OTA nativa operativa."
+    "notes": "Nuevo estilo profesional claro sobrio de alto contraste para lectura con linterna o a pleno sol."
   },
   "ios": {
     "versionName": "1.8",
